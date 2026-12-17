@@ -965,6 +965,8 @@ function paperType(n){
  c.fillText('hide a quiet secret beneath each pixel.',57.6,mid+118);
  c.beginPath();c.moveTo(112,mid+126);c.quadraticCurveTo(168,mid+119,220,mid+124);c.quadraticCurveTo(150,mid+122,112,mid+128);c.fillStyle=accent;c.fill();
  c.restore();
+ // Restore the caller's clip and transform before the next render frame.
+ c.restore();
 }
 function marks(n){
  const col=n?'#f6f5f924':'#140e2914';
