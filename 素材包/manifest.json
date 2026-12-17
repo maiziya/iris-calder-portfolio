@@ -1,0 +1,768 @@
+{
+ "identity": {
+  "designer": "Iris Calder",
+  "title": "Iris Calder — Internet Alchemist",
+  "email": "hello@iriscalder.studio",
+  "available": "January 2027",
+  "copyright": "© 2026"
+ },
+ "base": "./",
+ "imageCount": 37,
+ "images": [
+  {
+   "id": "alder-ceramics",
+   "name": "Alder Ceramics",
+   "path": "01-hero/lumen-ceramics.webp",
+   "alt": "Two potters in aprons standing in a sunlit studio courtyard",
+   "size": [
+    1536,
+    1024
+   ],
+   "source": "AI-generated with OpenAI image generation from a text prompt",
+   "license": "AI imagery, usage review required",
+   "project": {
+    "year": "2025",
+    "category": "Identity / Packaging",
+    "role": "Identity, Art Direction, Packaging",
+    "services": [
+     "Brand identity",
+     "Packaging system",
+     "Art direction"
+    ],
+    "desc": "A tactile identity for a small-batch ceramics studio. Warm clay, glaze and afternoon light shape a system that feels handmade at every touchpoint.",
+    "palette": [
+     "#D9C8B6",
+     "#B38466",
+     "#915536",
+     "#36261C"
+    ],
+    "accent": "#B4532E",
+    "accentHi": "#F2A385",
+    "crops": [
+     "34% 28%",
+     "70% 62%"
+    ]
+   }
+  },
+  {
+   "id": "spoke-club",
+   "name": "Spoke Club",
+   "path": "01-hero/cobalt-cyclists.webp",
+   "alt": "Three cyclists in matching orange jerseys against a mint wall",
+   "size": [
+    1536,
+    1024
+   ],
+   "source": "AI-generated with OpenAI image generation from a text prompt",
+   "license": "AI imagery, usage review required",
+   "project": {
+    "year": "2025",
+    "category": "Web / Art Direction",
+    "role": "Art Direction, Web Design, Interaction",
+    "services": [
+     "Website",
+     "Interaction design",
+     "Motion system"
+    ],
+    "desc": "A cycling club site built on the tension between high-visibility jerseys and quiet mint walls. Bold colour blocking keeps every ride easy to find.",
+    "palette": [
+     "#E55517",
+     "#A3BC99",
+     "#7C4022",
+     "#201D18"
+    ],
+    "accent": "#3352C9",
+    "accentHi": "#9DB4FF",
+    "crops": [
+     "18% 45%",
+     "68% 48%"
+    ]
+   }
+  },
+  {
+   "id": "trace",
+   "name": "Trace",
+   "path": "01-hero/orbo.webp",
+   "alt": "A designer sketching on a tablet beside a laptop and plants",
+   "size": [
+    1536,
+    1024
+   ],
+   "source": "AI-generated with OpenAI image generation from a text prompt",
+   "license": "AI imagery, usage review required",
+   "project": {
+    "year": "2024",
+    "category": "Product / Interaction",
+    "role": "Product Design, Interaction, Prototyping",
+    "services": [
+     "Interface design",
+     "Prototype",
+     "Design system"
+    ],
+    "desc": "A drawing tool for people who think with their hands. The interface recedes so the tablet, the stroke and the moment of making stay in focus.",
+    "palette": [
+     "#E2CFBC",
+     "#BB7F56",
+     "#2747B8",
+     "#D4512F"
+    ],
+    "accent": "#C24A2C",
+    "accentHi": "#F39B7C",
+    "crops": [
+     "62% 62%",
+     "30% 42%"
+    ]
+   }
+  },
+  {
+   "id": "first-crumb",
+   "name": "First Crumb",
+   "path": "01-hero/crumbhouse.webp",
+   "alt": "Overhead spread of pastries and coffee on marble",
+   "size": [
+    1536,
+    1024
+   ],
+   "source": "AI-generated with OpenAI image generation from a text prompt",
+   "license": "AI imagery, usage review required",
+   "project": {
+    "year": "2024",
+    "category": "Brand / E-commerce",
+    "role": "Brand Identity, Art Direction, E-commerce",
+    "services": [
+     "Brand identity",
+     "Packaging",
+     "Online store"
+    ],
+    "desc": "A bakery brand composed around morning light. Flaky golden pastries, porcelain whites and deep espresso browns carry the warmth from counter to screen.",
+    "palette": [
+     "#F2E9DF",
+     "#D5C3B1",
+     "#B58A4D",
+     "#50311A"
+    ],
+    "accent": "#9C6B1F",
+    "accentHi": "#E8BC72",
+    "crops": [
+     "30% 30%",
+     "68% 55%"
+    ]
+   }
+  },
+  {
+   "id": "mesa-retreat",
+   "name": "Mesa Retreat",
+   "path": "01-hero/sierra-retreat.webp",
+   "alt": "A lone figure among saguaro cacti in a desert garden",
+   "size": [
+    1536,
+    1024
+   ],
+   "source": "AI-generated with OpenAI image generation from a text prompt",
+   "license": "AI imagery, usage review required",
+   "project": {
+    "year": "2023",
+    "category": "Web / Campaign",
+    "role": "Creative Direction, Web Design, Copy",
+    "services": [
+     "Campaign site",
+     "Photography direction",
+     "Booking flow"
+    ],
+    "desc": "A slow-travel retreat set among saguaro and desert light. Layered landscape imagery and unhurried pacing invite visitors to wander before they book.",
+    "palette": [
+     "#B68C5D",
+     "#9B6E3E",
+     "#6A6342",
+     "#ABC5BA"
+    ],
+    "accent": "#3F7057",
+    "accentHi": "#8FD4B2",
+    "crops": [
+     "50% 45%",
+     "22% 58%"
+    ]
+   }
+  },
+  {
+   "id": "violet-horizon",
+   "name": "Violet Horizon",
+   "path": "01-hero/violet-horizon.webp",
+   "size": [
+    1664,
+    936
+   ],
+   "source": "AI-generated with OpenAI image generation using a user-supplied visual reference and a text prompt.",
+   "license": "AI imagery, usage review required"
+  },
+  {
+   "id": "iceland",
+   "name": "Iceland",
+   "path": "02-destinations/Iceland.png",
+   "alt": "A polaroid captioned Iceland",
+   "size": [
+    637,
+    777
+   ],
+   "license": "CC0 1.0",
+   "number": 1,
+   "layout": {
+    "cx": 982.59,
+    "cy": 370.28,
+    "w": 212.092,
+    "z": 7,
+    "ar": "637 / 777",
+    "mx": 65,
+    "my": 31,
+    "mw": 29
+   }
+  },
+  {
+   "id": "norway",
+   "name": "Norway",
+   "path": "02-destinations/Norway.png",
+   "alt": "A polaroid captioned Norway",
+   "size": [
+    662,
+    629
+   ],
+   "license": "CC0 1.0",
+   "number": 2,
+   "layout": {
+    "cx": 311.23,
+    "cy": 116.27,
+    "w": 177.669,
+    "z": 11,
+    "ar": "662 / 629",
+    "mx": 23,
+    "my": 22,
+    "mw": 26
+   }
+  },
+  {
+   "id": "japan",
+   "name": "Japan",
+   "path": "02-destinations/Japan.png",
+   "alt": "A polaroid captioned Japan",
+   "size": [
+    582,
+    550
+   ],
+   "license": "CC0 1.0",
+   "number": 3,
+   "layout": {
+    "cx": 441.86,
+    "cy": 352.08,
+    "w": 193.726,
+    "z": 15,
+    "ar": "582 / 550",
+    "mx": 35,
+    "my": 43,
+    "mw": 27
+   }
+  },
+  {
+   "id": "morocco",
+   "name": "Morocco",
+   "path": "02-destinations/Morocco.png",
+   "alt": "A polaroid captioned Morocco",
+   "size": [
+    755,
+    719
+   ],
+   "license": "CC0 1.0",
+   "number": 4,
+   "layout": {
+    "cx": 381.73,
+    "cy": 551.64,
+    "w": 191.631,
+    "z": 16,
+    "ar": "755 / 719",
+    "mx": 26,
+    "my": 64,
+    "mw": 27
+   }
+  },
+  {
+   "id": "switzerland",
+   "name": "Switzerland",
+   "path": "02-destinations/Switzerland.png",
+   "alt": "A polaroid captioned Switzerland",
+   "size": [
+    1005,
+    1135
+   ],
+   "license": "CC0 1.0",
+   "number": 5,
+   "layout": {
+    "cx": 164.38,
+    "cy": 44.99,
+    "w": 223.278,
+    "z": 13,
+    "ar": "1005 / 1135",
+    "mx": 13,
+    "my": 35,
+    "mw": 29
+   }
+  },
+  {
+   "id": "italy",
+   "name": "Italy",
+   "path": "02-destinations/Italy.png",
+   "alt": "A polaroid captioned Italy",
+   "size": [
+    556,
+    726
+   ],
+   "license": "CC0 1.0",
+   "number": 6,
+   "layout": {
+    "cx": 292.65,
+    "cy": 406.16,
+    "w": 185.295,
+    "z": 10,
+    "ar": "556 / 726",
+    "mx": 22,
+    "my": 50,
+    "mw": 25
+   }
+  },
+  {
+   "id": "france",
+   "name": "France",
+   "path": "02-destinations/France.png",
+   "alt": "A polaroid captioned France",
+   "size": [
+    625,
+    591
+   ],
+   "license": "CC0 1.0",
+   "number": 7,
+   "layout": {
+    "cx": 723.58,
+    "cy": 413.78,
+    "w": 208.139,
+    "z": 4,
+    "ar": "625 / 591",
+    "mx": 50,
+    "my": 51,
+    "mw": 28
+   }
+  },
+  {
+   "id": "portugal",
+   "name": "Portugal",
+   "path": "02-destinations/Portugal.png",
+   "alt": "A polaroid captioned Portugal",
+   "size": [
+    637,
+    710
+   ],
+   "license": "CC0 1.0",
+   "number": 8,
+   "layout": {
+    "cx": 1154.05,
+    "cy": 544.61,
+    "w": 212.092,
+    "z": 1,
+    "ar": "637 / 710",
+    "mx": 84,
+    "my": 65,
+    "mw": 29
+   }
+  },
+  {
+   "id": "spain",
+   "name": "Spain",
+   "path": "02-destinations/Spain.png",
+   "alt": "A polaroid captioned Spain",
+   "size": [
+    433,
+    582
+   ],
+   "license": "CC0 1.0",
+   "number": 9,
+   "layout": {
+    "cx": 867.36,
+    "cy": 398.36,
+    "w": 144.16,
+    "z": 8,
+    "ar": "433 / 582",
+    "mx": 85,
+    "my": 44,
+    "mw": 19
+   }
+  },
+  {
+   "id": "greece",
+   "name": "Greece",
+   "path": "02-destinations/Greece.png",
+   "alt": "A polaroid captioned Greece",
+   "size": [
+    637,
+    716
+   ],
+   "license": "CC0 1.0",
+   "number": 10,
+   "layout": {
+    "cx": 1285.05,
+    "cy": 82.61,
+    "w": 212.092,
+    "z": 14,
+    "ar": "637 / 716",
+    "mx": 82,
+    "my": 27,
+    "mw": 27
+   }
+  },
+  {
+   "id": "austria",
+   "name": "Austria",
+   "path": "02-destinations/Austria.png",
+   "alt": "A polaroid captioned Austria",
+   "size": [
+    990,
+    1113
+   ],
+   "license": "CC0 1.0",
+   "number": 11,
+   "layout": {
+    "cx": 1164.92,
+    "cy": 137.61,
+    "w": 211.111,
+    "z": 12,
+    "ar": "990 / 1113",
+    "mx": 48,
+    "my": 30,
+    "mw": 26
+   }
+  },
+  {
+   "id": "canada",
+   "name": "Canada",
+   "path": "02-destinations/Canada.png",
+   "alt": "A polaroid captioned Canada",
+   "size": [
+    762,
+    720
+   ],
+   "license": "CC0 1.0",
+   "number": 12,
+   "layout": {
+    "cx": 802.95,
+    "cy": 566.67,
+    "w": 182.347,
+    "z": 5,
+    "ar": "762 / 720",
+    "mx": 55,
+    "my": 67,
+    "mw": 27
+   }
+  },
+  {
+   "id": "new-zealand",
+   "name": "New Zealand",
+   "path": "02-destinations/New Zealand.png",
+   "alt": "A polaroid captioned New Zealand",
+   "size": [
+    791,
+    747
+   ],
+   "license": "CC0 1.0",
+   "number": 13,
+   "layout": {
+    "cx": 1381.78,
+    "cy": 137.49,
+    "w": 197.924,
+    "z": 3,
+    "ar": "791 / 747",
+    "mx": 93,
+    "my": 37,
+    "mw": 26
+   }
+  },
+  {
+   "id": "australia",
+   "name": "Australia",
+   "path": "02-destinations/Australia.png",
+   "alt": "A polaroid captioned Australia",
+   "size": [
+    518,
+    491
+   ],
+   "license": "CC0 1.0",
+   "number": 14,
+   "layout": {
+    "cx": 1065.79,
+    "cy": 471.88,
+    "w": 172.42,
+    "z": 6,
+    "ar": "518 / 491",
+    "mx": 71,
+    "my": 56,
+    "mw": 23
+   }
+  },
+  {
+   "id": "slovenia",
+   "name": "Slovenia",
+   "path": "02-destinations/Slovenia.png",
+   "alt": "A polaroid captioned Slovenia",
+   "size": [
+    626,
+    833
+   ],
+   "license": "CC0 1.0",
+   "number": 15,
+   "layout": {
+    "cx": 576.63,
+    "cy": 452.42,
+    "w": 208.582,
+    "z": 9,
+    "ar": "626 / 833",
+    "mx": 34,
+    "my": 58,
+    "mw": 26
+   }
+  },
+  {
+   "id": "istanbul",
+   "name": "Istanbul",
+   "path": "02-destinations/Istanbul.png",
+   "alt": "A polaroid captioned Istanbul",
+   "size": [
+    778,
+    733
+   ],
+   "license": "CC0 1.0",
+   "number": 16,
+   "layout": {
+    "cx": 654.54,
+    "cy": 319.71,
+    "w": 190.046,
+    "z": 2,
+    "ar": "778 / 733",
+    "mx": 50,
+    "my": 40,
+    "mw": 24
+   }
+  },
+  {
+   "id": "sticker1-art",
+   "name": "Sticker1-art",
+   "path": "02-destinations/Sticker1-art.png",
+   "size": [
+    328,
+    398
+   ],
+   "license": "CC0 1.0",
+   "layout": {
+    "cx": 364.53,
+    "cy": 328.1594,
+    "w": 54.6133,
+    "ar": "328 / 398",
+    "mx": 28,
+    "my": 37,
+    "mw": 8.0
+   }
+  },
+  {
+   "id": "sticker4",
+   "name": "Sticker4",
+   "path": "02-destinations/Sticker4.png",
+   "size": [
+    210,
+    174
+   ],
+   "license": "CC0 1.0",
+   "layout": {
+    "cx": 1075.5,
+    "cy": 338.5,
+    "w": 35,
+    "ar": "210 / 174",
+    "mx": 76,
+    "my": 35,
+    "mw": 5.8
+   }
+  },
+  {
+   "id": "pexels-arthousestudio-4344885",
+   "name": "River mouth",
+   "path": "03-philosophy/pexels-arthousestudio-4344885.jpg",
+   "size": [
+    2880,
+    3200
+   ],
+   "license": "CC0 1.0"
+  },
+  {
+   "id": "collage",
+   "name": "Collage",
+   "path": "03-philosophy/Collage.png",
+   "alt": "A scrapbook collage of a traveller standing with open arms before a mountain valley",
+   "size": [
+    1504,
+    1616
+   ],
+   "license": "CC0 1.0"
+  },
+  {
+   "id": "openedimage1",
+   "name": "Small Group Trips",
+   "path": "04-travel/OpenedImage1.png",
+   "alt": "A group of people in colorful rain ponchos hiking up a green hillside",
+   "size": [
+    1440,
+    1600
+   ],
+   "license": "CC0 1.0"
+  },
+  {
+   "id": "openedimage2",
+   "name": "Road Trips",
+   "path": "04-travel/OpenedImage2.png",
+   "alt": "A dark road cutting through an Icelandic volcanic landscape",
+   "size": [
+    1440,
+    1600
+   ],
+   "license": "CC0 1.0"
+  },
+  {
+   "id": "openedimage3",
+   "name": "Handpicked Stays",
+   "path": "04-travel/OpenedImage3.png",
+   "alt": "A traveller standing with arms open in front of a tall waterfall",
+   "size": [
+    1440,
+    1600
+   ],
+   "license": "CC0 1.0"
+  },
+  {
+   "id": "openedimage4",
+   "name": "Local Experiences",
+   "path": "04-travel/OpenedImage4.png",
+   "alt": "Three friends sitting on a beach at sunset raising a glass together",
+   "size": [
+    1440,
+    1600
+   ],
+   "license": "CC0 1.0"
+  },
+  {
+   "id": "backgroundimage",
+   "name": "BackgroundImage",
+   "path": "05-plan/BackgroundImage.png",
+   "size": [
+    2880,
+    2154
+   ],
+   "license": "CC0 1.0"
+  },
+  {
+   "id": "03-mountains-midground-1",
+   "name": "03_mountains_midground 1",
+   "path": "05-plan/03_mountains_midground 1.png",
+   "size": [
+    2688,
+    1800
+   ],
+   "license": "CC0 1.0"
+  },
+  {
+   "id": "02-steam-screen-blend-1",
+   "name": "02_steam_screen_blend 1",
+   "path": "05-plan/02_steam_screen_blend 1.png",
+   "size": [
+    2880,
+    1928
+   ],
+   "license": "CC0 1.0"
+  },
+  {
+   "id": "01-foreground-1",
+   "name": "01_foreground 1",
+   "path": "05-plan/01_foreground 1.png",
+   "size": [
+    2880,
+    1928
+   ],
+   "license": "CC0 1.0"
+  },
+  {
+   "id": "pin",
+   "name": "Pin",
+   "path": "05-plan/Pin.png",
+   "size": [
+    1368,
+    1468
+   ],
+   "license": "CC0 1.0"
+  },
+  {
+   "id": "vector1",
+   "name": "Vector1",
+   "path": "05-plan/Vector1.svg",
+   "size": [
+    300,
+    26
+   ],
+   "license": "CC0 1.0"
+  },
+  {
+   "id": "vector2",
+   "name": "Vector2",
+   "path": "05-plan/Vector2.svg",
+   "size": [
+    220,
+    26
+   ],
+   "license": "CC0 1.0"
+  }
+ ],
+ "fonts": [
+  {
+   "family": "Archivo",
+   "path": "fonts/archivo.woff2",
+   "weight": "100 900",
+   "style": "normal",
+   "license": "fonts/archivo-OFL.txt"
+  },
+  {
+   "family": "Inter",
+   "path": "fonts/inter.woff2",
+   "weight": "100 900",
+   "style": "normal",
+   "license": "fonts/inter-OFL.txt"
+  },
+  {
+   "family": "Instrument Serif",
+   "path": "fonts/instrument-serif-latin-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "license": "fonts/instrument-serif-OFL.txt"
+  },
+  {
+   "family": "Instrument Serif",
+   "path": "fonts/instrument-serif-latin-400-italic.woff2",
+   "weight": "400",
+   "style": "italic",
+   "license": "fonts/instrument-serif-OFL.txt"
+  },
+  {
+   "family": "Inter Tight",
+   "path": "fonts/inter-tight-latin-wght-normal.woff2",
+   "weight": "100 900",
+   "style": "normal",
+   "license": "fonts/inter-tight-OFL.txt"
+  },
+  {
+   "family": "Caveat",
+   "path": "fonts/caveat-latin-wght-normal.woff2",
+   "weight": "400 700",
+   "style": "normal",
+   "license": "fonts/caveat-OFL.txt"
+  }
+ ]
+}
