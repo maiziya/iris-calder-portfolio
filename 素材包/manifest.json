@@ -7,7 +7,7 @@
   "copyright": "© 2026"
  },
  "base": "./",
- "imageCount": 37,
+ "imageCount": 35,
  "images": [
   {
    "id": "alder-ceramics",
@@ -586,14 +586,17 @@
    }
   },
   {
-   "id": "pexels-arthousestudio-4344885",
-   "name": "River mouth",
-   "path": "03-philosophy/pexels-arthousestudio-4344885.jpg",
+   "id": "sal-river",
+   "name": "Sal River",
+   "path": "03-philosophy/sal-river.webp",
    "size": [
-    2880,
-    3200
+    4032,
+    2268
    ],
-   "license": "CC0 1.0"
+   "license": "CC0 1.0",
+   "source": "WordPress Photo Directory",
+   "sourcePage": "https://wordpress.org/photos/photo/85867d174c/",
+   "author": "Hardeep Asrani"
   },
   {
    "id": "collage",
@@ -607,37 +610,19 @@
    "license": "CC0 1.0"
   },
   {
-   "id": "openedimage1",
-   "name": "Small Group Trips",
-   "path": "04-travel/OpenedImage1.png",
-   "alt": "A group of people in colorful rain ponchos hiking up a green hillside",
-   "size": [
-    1440,
-    1600
-   ],
-   "license": "CC0 1.0"
-  },
-  {
-   "id": "openedimage2",
-   "name": "Road Trips",
-   "path": "04-travel/OpenedImage2.png",
-   "alt": "A dark road cutting through an Icelandic volcanic landscape",
-   "size": [
-    1440,
-    1600
-   ],
-   "license": "CC0 1.0"
-  },
-  {
-   "id": "openedimage3",
+   "id": "turquoise-falls",
    "name": "Handpicked Stays",
-   "path": "04-travel/OpenedImage3.png",
-   "alt": "A traveller standing with arms open in front of a tall waterfall",
+   "path": "04-travel/turquoise-falls.webp",
+   "alt": "A traveller looking toward a waterfall in a turquoise river gorge",
    "size": [
-    1440,
-    1600
+    2304,
+    4096
    ],
-   "license": "CC0 1.0"
+   "license": "CC0 1.0",
+   "source": "WordPress Photo Directory",
+   "sourcePage": "https://wordpress.org/photos/photo/7996a11346/",
+   "author": "shirishpoudel07",
+   "textWidth": 400
   },
   {
    "id": "openedimage4",
@@ -648,7 +633,8 @@
     1440,
     1600
    ],
-   "license": "CC0 1.0"
+   "license": "CC0 1.0",
+   "textWidth": 490
   },
   {
    "id": "backgroundimage",
