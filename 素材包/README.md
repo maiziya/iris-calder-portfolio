@@ -11,4 +11,4 @@
 
 `manifest.json` 记录图片尺寸、英文 alt、五件作品的 project 数据（含色板、accent、accentHi、crops）、拍立得 layout（1440×687 画框内 cx/cy/w/z/ar 与窄屏 mx/my/mw）及字体清单。作品与拍立得对应：Alder Ceramics→Morocco，Spoke Club→Japan，Trace→Greece，First Crumb→Portugal，Mesa Retreat→Slovenia。
 
-许可：31 张为 CC0 1.0 / 原创生成，6 张首屏图像为演示用 AI 生成（OpenAI 图像生成，仅演示用），字体为 SIL OFL 1.1；来源与许可见 `许可与来源.md` 与 `fonts/*-OFL.txt`。素材均已检查不含 EXIF/GPS/联系方式等可识别元数据；仅保留虚构身份 Iris Calder 与演示邮箱 hello@iriscalder.studio。
+许可：29 张为 CC0 1.0 / 原创生成，6 张首屏图像为演示用 AI 生成（OpenAI 图像生成，仅演示用），字体为 SIL OFL 1.1；来源与许可见 `许可与来源.md` 与 `fonts/*-OFL.txt`。素材均已检查不含 EXIF/GPS/联系方式等可识别元数据；仅保留虚构身份 Iris Calder 与演示邮箱 hello@iriscalder.studio。
